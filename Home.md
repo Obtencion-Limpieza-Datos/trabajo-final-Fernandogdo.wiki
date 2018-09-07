@@ -1,4 +1,4 @@
-Welcome to the trabajo-final-Fernandogdo wiki!
+# Welcome to the trabajo-final-Fernandogdo wiki!
 
 ### Obtener un dataset de ambar o conseguir datos de productos de diferentes categorias por medio de scrappy a la pagina de amazon o cualquier otra pagina que contenga productos.
 ### Con los datos obtenidos aplicar los contendos revisados, de las librerias pandas, matplotlib, numpy, generando graficas acorde a las caracterisitcas, como precios, el tipo de producto.
